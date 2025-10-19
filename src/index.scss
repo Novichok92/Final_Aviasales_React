@@ -1,0 +1,85 @@
+@import "./style/color.scss";
+@import "./style/fonts.scss";
+@import "./components/sidebar__menu/index.scss";
+@import "./components/filtersTransfer/index.scss";
+@import "./components/filtersCompany/index.scss";
+@import "./components/menu/index.scss";
+@import "./components/ticket/index.scss";
+@import "./components/button/index.scss";
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: $bg;
+}
+
+.container {
+  display: block;
+  max-width: 1960px;
+  margin: 0 auto 0;
+  padding: 0 20px;
+}
+
+.header {
+  padding: 84px 0 0 0;
+  width: 1050px;
+  margin: 0 auto 21px;
+
+  & .header__content {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+  }
+
+  & .logo {
+    display: block;
+    padding: 0;
+  }
+
+  &__title {
+    font-family: "Inter";
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #4E148C;
+  }
+}
+
+.section {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.sidebar-second {
+  display: none;
+}
+
+@media (max-width: 1100px) {
+  .container {
+    padding: 0;
+  }
+
+  .sidebar-second {
+    display: flex;
+  }
+
+  .header {
+    width: 57px;
+    padding: 19px 0 0 0;
+    margin: 0 auto 27px;
+
+    & .logo {
+      width: 57px;
+      height: 46px;
+    }
+
+    &__title {
+      display: none;
+    }
+  }
+
+}

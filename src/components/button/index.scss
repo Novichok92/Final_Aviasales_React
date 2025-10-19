@@ -1,0 +1,31 @@
+.button {
+  display: block;
+  width: 100%;
+  height: 62px;
+  background-color: $commonBlue;
+  color: #fff;
+  border: none;
+  font-family: "Inter";
+  font-weight: 700;
+  border-radius: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  margin: 0 auto;
+  transition: all 150ms linear;
+
+  &:active {
+    background-color: #660a5aa2;
+  }
+}
+
+@media (max-width: 1100px) {
+  .button {
+    margin-bottom: 103px;
+  }
+}
+
+@media (max-width: 430px) {
+  .button {
+    margin-bottom: 147px;
+  }
+}

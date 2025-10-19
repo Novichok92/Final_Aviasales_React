@@ -1,0 +1,78 @@
+@import "../../style/color.scss";
+
+.menu__filters-transfer {
+  display: block;
+  box-sizing: border-box;
+  width: 272px;
+  font-family: "Inter";
+  font-size: 16px;
+  font-weight: 500;
+  background-color: #E8EBF2;
+  color: #858AE3;
+  border-radius: 10px;
+  padding: 19px 19px 47px 18px;
+  margin-bottom: 47px;
+
+  &-list {
+    list-style: none;
+  }
+
+  &-item {
+    padding: 0 20px 0 63px;
+    margin: 0 0 19px 0;
+    height: 23px;
+    line-height: 100%;
+    vertical-align: middle;
+    transition: all 150ms ease-out;
+
+    &:first-child {
+      padding: 0;
+      margin: 0 0 26px 0;
+      cursor: default;
+      font-weight: 700;
+      font-size: 20px;
+      color: #4E148C;
+
+      &:hover {
+        background-color: unset;
+        text-decoration: none;
+      }
+    }
+
+    &:hover {
+      text-decoration: underline 2px;
+      color: #4E148C;
+    }
+  }
+}
+
+.input__transfer {
+  position: relative;
+  width: 0px;
+  height: 0px;
+
+  &::after {
+    content: "";
+    cursor: pointer;
+    text-align: center;
+    border-radius: 4px;
+    top: -15px;
+    left: -40px;
+    position: absolute;
+    width: 21px;
+    height: 21px;
+    border: 1px solid $commonBlue;
+  }
+
+  &:checked {
+    &:after {
+      content: url("./images/check.svg");
+    }
+  }
+}
+
+@media (max-width: 430px) {
+  .menu__filters-transfer {
+    width: 200px;
+  }
+}

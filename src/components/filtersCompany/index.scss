@@ -1,0 +1,83 @@
+@import "../../style/color.scss";
+
+.menu__filters-company {
+  display: block;
+  box-sizing: border-box;
+  width: 272px;
+  font-family: "Inter";
+  font-size: 16px;
+  font-weight: 500;
+  background-color: #E8EBF2;
+  color: #858AE3;
+  border-radius: 10px;
+  padding: 19px 19px 31px 18px;
+  margin-bottom: 20px;
+
+  &-list {
+    list-style: none;
+  }
+
+  &-item {
+    padding: 0 20px 0px 46px;
+    position: relative;
+    height: 35px;
+    line-height: 100%;
+    transition: all 150ms ease-out;
+    margin: 10px 0 0 0;
+
+    & label {
+      cursor: pointer;
+    }
+
+    &:first-child {
+      padding: 0;
+      margin: 0;
+      cursor: default;
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 100%;
+      color: #4E148C;
+
+      &:hover {
+        background-color: unset;
+        text-decoration: none;
+      }
+    }
+
+    &:hover {
+      text-decoration: underline 2px;
+      color: #4E148C;
+    }
+
+    & input {
+      width: 0px;
+      height: 0px;
+
+      &::after {
+        content: "";
+        position: absolute;
+        text-align: center;
+        line-height: 22px;
+        cursor: pointer;
+        border-radius: 50%;
+        top: -5px;
+        left: 20px;
+        width: 21px;
+        height: 21px;
+        border: 1px solid #4E148C;
+      }
+
+      &:checked {
+        &:after {
+          content: url("./images/select.svg");
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 430px) {
+  .menu__filters-company {
+    width: 150px;
+  }
+}
